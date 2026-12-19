@@ -24,7 +24,7 @@ export const profile = {
   avatar: "/avatar.png",
   github: "https://github.com/PrivateEyeZero",
   githubUser: "PrivateEyeZero",
-  badges: ["学生エンジニア", "長期インターン 約2年半"],
+  badges: ["学生エンジニア", "長期インターン (2024/08 ~ 現在)"],
   summary:
     "Java と TypeScript を中心に、Minecraft サーバー向けプラグインから Web アプリケーションまで開発しています。IT企業での約2年半の長期インターンで、チームでのプロダクト開発を経験しました。",
   about:
@@ -50,10 +50,10 @@ export const technologies = [
 
 export const careers: Career[] = [
   {
-    period: "約2年半 ・ 長期インターン",
+    period: "長期インターン (2024/08 ~ 現在)",
     title: "AI・DX系スタートアップ ― ソフトウェアエンジニア（インターン）",
     description:
-      "長期インターンを通じて、主に Web アプリケーション開発に携わりました。社員エンジニアと同じチームでの開発を通じて、要件定義からテストまでの一連の流れ、およびコードレビューやドキュメント作成を始めとするチーム開発の基礎を学びました。",
+      "長期インターンを通じて、主に Web アプリケーション開発に携わりました。社員エンジニアと同じチームでの開発を通じて、要件定義からテストまでの一連の流れ、およびコードレビューやドキュメント作成を始めとするチーム開発の基礎を学び、実務経験を通したさらなる成長を目指しています。",
     tags: ["TypeScript", "チーム開発", "コードレビュー"],
   },
 ];
