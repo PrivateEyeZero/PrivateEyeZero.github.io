@@ -3,6 +3,7 @@ import { profile } from "@/data/profile";
 const navItems = [
   { href: "#about", label: "About" },
   { href: "#career", label: "Career" },
+  { href: "#research", label: "Research" },
   { href: "#now", label: "Now" },
   { href: "#works", label: "Works" },
 ];

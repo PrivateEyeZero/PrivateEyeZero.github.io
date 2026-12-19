@@ -1,5 +1,6 @@
 import { About } from "@/components/About";
 import { Career } from "@/components/Career";
+import { Research } from "@/components/Research";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
 import { Now } from "@/components/Now";
@@ -16,6 +17,7 @@ export default function Home() {
         <Hero />
         <About />
         <Career />
+        <Research />
         <Now />
         <Section id="works" title="Works">
           <p className="-mt-2 mb-5 text-sm text-muted">

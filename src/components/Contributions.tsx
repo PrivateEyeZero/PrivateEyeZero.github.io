@@ -1,6 +1,3 @@
-// GitHub の草（コントリビューション）とストリークを表示する。
-// データは github-contributions-api.jogruber.de（GitHub の公開プロフィールを JSON 化する非公式 API）から取得。
-// 静的書き出し（GitHub Pages）なので、取得はビルド時の 1 回だけ。毎日の再ビルドで更新する（.github/workflows/deploy.yml）。
 type Day = { date: string; count: number; level: 0 | 1 | 2 | 3 | 4 };
 type ApiResponse = { total: Record<string, number>; contributions: Day[] };
 type Streak = { days: number; start: string; end: string };
@@ -13,7 +10,6 @@ type Stats = {
   lastYearTotal: number;
 };
 
-// GitHub と同じ緑の 5 段階
 const levelClass = ["bg-[#ebedf0]", "bg-[#9be9a8]", "bg-[#40c463]", "bg-[#30a14e]", "bg-[#216e39]"];
 
 async function getStats(user: string): Promise<Stats | null> {
@@ -22,8 +18,6 @@ async function getStats(user: string): Promise<Stats | null> {
     if (!res.ok) throw new Error(`GitHub contributions API: ${res.status}`);
     return toStats((await res.json()) as ApiResponse);
   } catch (e) {
-    // CI ではビルドを失敗させ、公開中のページ（前回の草）をそのまま残す。
-    // ローカルでは草の欄を出さずにビルドを続ける。
     if (process.env.CI) throw e;
     console.warn(e);
     return null;
@@ -54,7 +48,7 @@ function toStats(data: ApiResponse): Stats {
   }
   const current: Streak = n > 0 ? { days: n, start: days[i + 1].date, end } : { days: 0, start: "", end: "" };
 
-  // 草は日曜始まりで 53 週分
+  // 過去 1 年分のデータ（今日を含む 365 日分）
   const weekday = new Date(today).getUTCDay();
   const lastYear = days.slice(-(52 * 7 + weekday + 1));
 

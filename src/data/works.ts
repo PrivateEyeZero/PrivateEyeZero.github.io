@@ -1,10 +1,3 @@
-// 作品データ。ここを編集するだけで一覧が更新されます。
-// 「サムネ・説明文・リンク」の3点セットで書く。
-//   desc  : 何を・何のために・何を工夫したか を1〜2行で（「頑張りました」ではなく具体的に）
-//   lang  : 絞り込みに使うメイン言語
-//   thumb : public/ 以下の画像パス（例: "/works/supercraft.webp"、16:9・100〜200KB 目安）。省略時は仮サムネ
-// ※ 説明文はリポジトリ名・設定ファイルから推測したものを含みます。実際の内容に合わせて修正してください。
-
 export type Lang = "Java" | "TypeScript" | "Python" | "Rust";
 
 export type Work = {
@@ -29,14 +22,6 @@ export const works: Work[] = [
     year: 2026,
     repo: gh("PrivateEyeZero.github.io"),
     demo: "https://privateeyezero.github.io/",
-  },
-  {
-    title: "GraduationResearch",
-    desc: "卒業研究で開発した Web アプリケーション。Next.js + Chakra UI のフロントエンドと、Express + MySQL のバックエンドで構成し、Discord と連携。",
-    lang: "TypeScript",
-    tags: ["Next.js", "Express", "MySQL", "Discord.js"],
-    year: 2024,
-    repo: gh("GraduationResearch"),
   },
   {
     title: "InventoryShare",
