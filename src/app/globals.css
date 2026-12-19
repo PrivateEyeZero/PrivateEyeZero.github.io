@@ -1,26 +1,45 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* 配色・角丸・影は CraftersHub のトーンを参考に */
+@theme {
+  --font-sans: var(--font-noto-sans-jp), system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif;
+
+  --color-bg: #f7f8fc;
+  --color-ink: #182230;
+  --color-ink-soft: #354258;
+  --color-muted: #526075;
+  --color-line: #d9e1ed;
+  --color-glass-line: #6c7b9b40;
+  --color-accent: #234fc5;
+  --color-accent-hover: #193da3;
+  --color-accent-soft: #edf2ff;
+  --color-accent-softer: #dce5ff;
+  --color-tag: #e9eef8;
+  --color-warning: #805014;
+  --color-warning-soft: #fff4dd;
+
+  --radius-card: 20px;
+  --shadow-glass: 0 6px 22px #2331551f, inset 0 1px 0 #ffffffeb;
+  --shadow-pill: inset 0 1px #ffffffc7, 0 2px 5px #23315512;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, #dce5ff 0%, transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, #eff3ff 0%, transparent 60%),
+    var(--color-bg);
+  background-repeat: no-repeat;
+  background-color: var(--color-bg);
+}
+
+@utility glass-panel {
+  border: 1px solid var(--color-glass-line);
+  border-radius: var(--radius-card);
+  background: linear-gradient(145deg, #ffffffd9, #ffffffa6);
+  box-shadow: var(--shadow-glass);
 }
