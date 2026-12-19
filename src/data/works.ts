@@ -22,6 +22,15 @@ const gh = (name: string) => `https://github.com/PrivateEyeZero/${name}`;
 
 export const works: Work[] = [
   {
+    title: "Portfolio（このサイト）",
+    desc: "作品と経歴をまとめたポートフォリオサイト。GitHub Actions を用いて、GitHub のコミット状況などを自動更新している。",
+    lang: "TypeScript",
+    tags: ["Next.js", "Tailwind CSS", "GitHub Actions", "GitHub Pages"],
+    year: 2026,
+    repo: gh("PrivateEyeZero.github.io"),
+    demo: "https://privateeyezero.github.io/",
+  },
+  {
     title: "GraduationResearch",
     desc: "卒業研究で開発した Web アプリケーション。Next.js + Chakra UI のフロントエンドと、Express + MySQL のバックエンドで構成し、Discord と連携。",
     lang: "TypeScript",
@@ -31,7 +40,7 @@ export const works: Work[] = [
   },
   {
     title: "InventoryShare",
-    desc: "Minecraft サーバー向けプラグイン。プレイヤー間でインベントリを共有する仕組みを提供。",
+    desc: "Minecraft サーバー向けプラグイン。サーバ間でプレイヤーのインベントリを共有する仕組みを提供。",
     lang: "Java",
     tags: ["Spigot API"],
     year: 2023,
